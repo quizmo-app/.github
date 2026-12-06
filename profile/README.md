@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/quizmo-app/.github/main/profile/assets/banner.svg" alt="Quizmo — quiz en direct pour vos cours" width="100%"/>
+<img src="./assets/banner.svg" alt="Quizmo — quiz en direct pour vos cours" width="100%"/>
 
 <br/>
 
@@ -21,7 +21,7 @@
 ## 🎬 Comment ça marche
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/quizmo-app/.github/main/profile/assets/steps.svg" alt="1. Lancer, 2. Répondre, 3. Podium" width="100%"/>
+<img src="./assets/steps.svg" alt="1. Lancer, 2. Répondre, 3. Podium" width="100%"/>
 </div>
 
 <br/>
@@ -111,7 +111,7 @@ L'API est servie sur `http://localhost:8000` ; la documentation interactive (Swa
 Quizmo emprunte le langage des quiz en direct : **aplats saturés, formes très arrondies, typographie épaisse** et gros chiffres lisibles depuis le fond d'une salle. Deux thèmes, deux contextes : le *tableau de bord* (clair) pour préparer, la *session live* (violet profond) pour projeter.
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/quizmo-app/.github/main/profile/assets/palette.svg" alt="Palette Quizmo : brand, accent, success, danger, ink, surface" width="100%"/>
+<img src="./assets/palette.svg" alt="Palette Quizmo : brand, accent, success, danger, ink, surface" width="100%"/>
 </div>
 
 > [!WARNING]
